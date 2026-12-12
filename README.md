@@ -1,14 +1,16 @@
 🛡️ Web Application Vulnerability Scanner
 A Python-based Web Application Vulnerability Scanner that performs automated security assessments on web applications. The scanner crawls target websites, analyzes forms and URLs, checks for common web security issues, and generates detailed vulnerability reports through an easy-to-use Flask web interface.
 
-🚀 Live Demo
-🔗 Try the Web Application Vulnerability Scanner here:
+## 🚀 Live Demo
 
-👉 Launch SENTINEL X – Vulnerability Scanner
+👉 [**Launch SENTINEL X – Vulnerability Scanner**](https://koreaishwarya.github.io/Cyber-security-project-2/)
+
+Explore the live security dashboard, vulnerability scanning, OWASP Top 10 coverage, and reports.
 
 
 
-Access the SENTINEL X security dashboard to explore vulnerability scanning, security findings, OWASP Top 10 coverage, and reports.
+
+
 
 🌐 Features
 🔍 Website Crawling
